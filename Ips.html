@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+  <head>
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != 'dataLayer' ? '&l=' + l : '';
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, 'script', 'dataLayer', 'GTM-XYZ12345');
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google tag (gtag.js) - Ads Conversion -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-54321098765"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'AW-54321098765');
+    </script>
+
+    <!-- Google tag (gtag.js) - Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-A9B8C7D6E5"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      gtag('config', 'G-A9B8C7D6E5');
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/static/favicon-180.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon-16.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Proyecto Innovador - Landing Page</title>
+
+    <!-- Rewardful -->
+    <script>
+      (function (w, r) {
+        w._rwq = r;
+        w[r] =
+          w[r] ||
+          function () {
+            (w[r].q = w[r].q || []).push(arguments);
+          };
+      })(window, 'rewardful');
+    </script>
+    <script async src="https://r.wdfl.co/rw.js" data-rewardful="ABCDE987"></script>
+
+    <!-- Font scaling -->
+    <script>
+      function setRootFontSize() {
+        const baseSize = 14;
+        const scaleFactor = window.innerWidth / 393;
+        document.documentElement.style.fontSize = `${baseSize * scaleFactor}px`;
+      }
+      setRootFontSize();
+      window.addEventListener('resize', setRootFontSize);
+    </script>
+
+    <!-- Preload proxy -->
+    <script>
+      try {
+        const READDY_PRELOAD = {};
+        READDY_PRELOAD['toggles'] = fetch('/api/public/toggles', {
+          method: 'GET'
+        }).then((res) => res.json());
+        window.READDY_PRELOAD = READDY_PRELOAD;
+      } catch (error) {
+        console.error('Preload proxy error:', error);
+      }
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = '2.0';
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '2233445566778899');
+      fbq('track', 'PageView');
+    </script>
+
+    <!-- Custom Styles -->
+    <style>
+      :root {
+        --primary: #4F46E5;
+        --primary-light: #4338CA;
+        --text: #1F2937;
+        --bg: #FFFFFF;
+        --gray: #6B7280;
+        --border: #E5E7EB;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+      }
+
+      h1, h2, h3 {
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      h1 {
+        font-size: 3.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1.2rem;
+      }
+
+      p {
+        font-size: 1.25rem;
+        margin-bottom: 1.5rem;
+        color: var(--gray);
+      }
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 0.8rem 1.8rem;
+        border-radius: 0.5rem;
+        font-weight: 600;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+      }
+
+      .btn-primary {
+        background-color: var(--primary);
+        color: white;
+        border: none;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--primary-light);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
+      }
+
+      .hero {
+        padding: 8rem 0 6rem;
+        text-align: center;
+        background: linear-gradient(135deg, #f5f3ff 0%, #e0e7ff 100%);
+      }
+
+      .features {
+        padding: 6rem 0;
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 3rem;
+      }
+
+      .feature-card {
+        background: white;
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        text-align: center;
+        transition: transform 0.3s ease;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .feature-card h3 {
+        margin: 1.5rem 0 1rem;
+        color: var(--text);
+      }
+
+      .cta {
+        padding: 6rem 0;
+        text-align: center;
+        background: var(--primary);
+        color: white;
+      }
+
+      .cta h2 {
+        color: white;
+        margin-bottom: 1.5rem;
+      }
+
+      .cta .btn {
+        background-color: white;
+        color: var(--primary);
+        border: none;
+      }
+
+      .cta .btn:hover {
+        background-color: #f0f0f0;
+      }
+
+      footer {
+        padding: 3rem 0;
+        text-align: center;
+        color: var(--gray);
+        border-top: 1px solid var(--border);
+      }
+
+      /* Responsive adjustments */
+      @media (max-width: 768px) {
+        h1 { font-size: 2.5rem; }
+        h2 { font-size: 2rem; }
+        p { font-size: 1.1rem; }
+        .hero { padding: 6rem 0 4rem; }
+      }
+
+      /* Placeholder logo */
+      .logo {
+        height: 40px;
+        background-color: var(--primary);
+        display: inline-block;
+        border-radius: 8px;
+        margin-right: 0.5rem;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Facebook Pixel Code -->
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=2233445566778899&ev=PageView&noscript=1"
+      />
+    </noscript>
+
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+      <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-XYZ12345"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <!-- Header -->
+    <header style="padding: 1rem 0; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.05);">
+      <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+        <div style="display: flex; align-items: center;">
+          <div class="logo"></div>
+          <a href="#" style="font-weight: 700; font-size: 1.2rem;">Mi Proyecto</a>
+        </div>
+        <nav>
+          <a href="#" style="margin-left: 2rem; font-weight: 500;">Características</a>
+          <a href="#" style="margin-left: 2rem; font-weight: 500;">Precios</a>
+          <a href="#" style="margin-left: 2rem; font-weight: 500;">Blog</a>
+          <a href="#" style="margin-left: 2rem; font-weight: 500;">Iniciar Sesión</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1>Transforma tu negocio con IA</h1>
+        <p>Descubre cómo nuestra plataforma revolucionaria puede automatizar procesos y aumentar tu productividad.</p>
+        <a href="#" class="btn btn-primary">Empieza Gratis</a>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <div class="container">
+        <h2>Características poderosas, hechas simples</h2>
+        <p>Toda la funcionalidad que necesitas en un solo lugar.</p>
+
+        <div class="feature-grid">
+          <div class="feature-card">
+            <h3>Automatización Inteligente</h3>
+            <p>Configura flujos de trabajo automatizados que ahorran horas de trabajo manual.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Integración Universal</h3>
+            <p>Conecta con tus herramientas favoritas como Slack, Trello, y más.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Análisis en Tiempo Real</h3>
+            <p>Visualiza el rendimiento de tus procesos con paneles interactivos.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <h2>¿Listo para innovar?</h2>
+        <p>Únete a miles de equipos que ya están transformando su forma de trabajar.</p>
+        <a href="#" class="btn">Comenzar Ahora</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>© 2025 Mi Proyecto Innovador. Todos los derechos reservados.</p>
+        <p style="margin-top: 0.5rem;">
+          <a href="#" style="margin: 0 1rem;">Privacidad</a>
+          <a href="#" style="margin: 0 1rem;">Términos</a>
+          <a href="#" style="margin: 0 1rem;">Contacto</a>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Static Assets -->
+    <script type="module" crossorigin src="/static/app-main.js"></script>
+    <link rel="stylesheet" crossorigin href="/static/app-styles.css">
+
+  </body>
+</html>
+
